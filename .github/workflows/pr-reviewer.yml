@@ -1,0 +1,21 @@
+name: PR Reviewer
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: read
+  pull-requests: write
+  issues: write
+
+jobs:
+  review:
+    if: github.event.issue.pull_request
+    runs-on: ubuntu-latest
+    steps:
+      - name: PR Reviewer
+        uses: openscilab/pr-reviewer@dev
+        with:
+          bot_github_token: ${{ secrets.BOT_GITHUB_TOKEN }}
+          ai_api_key: ${{ secrets.AI_API_KEY }}
