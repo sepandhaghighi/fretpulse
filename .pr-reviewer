@@ -4,7 +4,7 @@ allowed_users = ["sepandhaghighi"]
 post_pr_comment = true
 review_event = "COMMENT"
 max_diff_chars = 60000
-ignore_patterns = ["*.lock", "package-lock.json", "pnpm-lock.yaml", "dist/**", "build/**"]
+ignore_patterns = ["*.lock", "package-lock.json", "pnpm-lock.yaml", "dist/**", "build/**", "libs/**", "*.min.js", "*.min.css"]
 
 [ai]
 provider = "openrouter"
