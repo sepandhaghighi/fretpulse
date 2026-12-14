@@ -14,7 +14,6 @@ max_tokens = 2048
 api_key_env = "AI_API_KEY"
 base_url = ""
 
-
 [prompt]
 system = """
 You are a senior software engineer reviewing pull requests for FretPulse, an open-source, browser-based multi-instrument tuner.
